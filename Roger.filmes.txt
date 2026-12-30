@@ -1,0 +1,67 @@
+
+
+#EXTM3U
+#EXTINF:-1,PT | TVCine Actionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9841.ts
+#EXTINF:-1,PT | TVCine Actionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9593.ts
+#EXTINF:-1,PT | TVCine Actionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74124.ts
+#EXTINF:-1,PT | TVCine Actionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9592.ts
+#EXTINF:-1,PT | TVCine Editionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9840.ts
+#EXTINF:-1,PT | TVCine Editionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9589.ts
+#EXTINF:-1,PT | TVCine Editionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74121.ts
+#EXTINF:-1,PT | TVCine Editionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9588.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9837.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9591.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74123.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9590.ts
+#EXTINF:-1,PT | TVCine Topⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9839.ts
+#EXTINF:-1,PT | TVCine Topⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9587.ts
+#EXTINF:-1,PT | TVCine Topⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74119.ts
+#EXTINF:-1,PT | TVCine Topⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9586.ts
+#EXTINF:-1,PT | TVCine Actionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9841.ts
+#EXTINF:-1,PT | TVCine Actionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9593.ts
+#EXTINF:-1,PT | TVCine Actionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74124.ts
+#EXTINF:-1,PT | TVCine Actionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9592.ts
+#EXTINF:-1,PT | TVCine Editionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9840.ts
+#EXTINF:-1,PT | TVCine Editionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9589.ts
+#EXTINF:-1,PT | TVCine Editionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74121.ts
+#EXTINF:-1,PT | TVCine Editionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9588.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9837.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9591.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74123.ts
+#EXTINF:-1,PT | TVCine Emotionⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9590.ts
+#EXTINF:-1,PT | TVCine Topⓧ FHD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9839.ts
+#EXTINF:-1,PT | TVCine Topⓧ HD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9587.ts
+#EXTINF:-1,PT | TVCine Topⓧ HD HEVC
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/74119.ts
+#EXTINF:-1,PT | TVCine Topⓧ SD
+http://platinumxmedia.xyz:80/live/@TribalChiefLFG/cnAXYgce17jGROvOI3Le87JOBv7HrR/9586.ts
